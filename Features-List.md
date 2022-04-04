@@ -2,7 +2,7 @@
 * Users can create an account, log into an existing account, and if logged in, they can log out of their account and return to an unauthorized state of the webpage
 
 # Music Library
-* Users are able to access a music library that is sorted by albums, and within the albums the entire track list is displayed underneath. (/get)
+* Users are able to access a music library that displays each song by date of upload. (/get)
 * Users are able to upload songs directly to swagcloud as long as the upload passes the validations in place within the webpage. (/post)
 * Users are able to edit their uploads, being able to change the song title and description of the album if needed. (/patch)
 * Users are also given the ability to delete their own personal uploads.
